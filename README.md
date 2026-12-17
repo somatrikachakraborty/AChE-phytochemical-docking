@@ -18,7 +18,8 @@ Molecular docking will be used to investigate the predicted binding interactions
 ## Tools and Software
 
 - AutoDock Vina
-- PyMOL or Discovery Studio Visualizer
+- PyMOL
+-  Discovery Studio Visualizer
 - PubChem
 - RCSB Protein Data Bank
 - Git and GitHub
