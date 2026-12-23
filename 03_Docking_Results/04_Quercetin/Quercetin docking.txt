@@ -1,0 +1,80 @@
+Microsoft Windows [Version 10.0.22631.6199]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\DELL>cd..
+
+C:\Users>cd..
+
+C:\>cd 03_Docking_RUN
+
+C:\03_Docking_RUN>cd 04_Quercetin
+
+C:\03_Docking_RUN\04_Quercetin>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 2A72-1E4A
+
+ Directory of C:\03_Docking_RUN\04_Quercetin
+
+12/23/2026  08:50 PM    <DIR>          .
+12/23/2026  07:54 PM    <DIR>          ..
+12/23/2026  07:44 PM           409,610 AChE_chain_A_cleaned.pdbqt
+12/23/2026  08:45 PM             2,806 Quercetin.pdbqt
+12/23/2026  08:50 PM               213 Quercetin.txt
+               3 File(s)        412,629 bytes
+               2 Dir(s)  186,187,804,672 bytes free
+
+C:\03_Docking_RUN\04_Quercetin>"C:\Program Files (x86)\vina\vina_1.2.7_win.exe" --config Quercetin.txt
+AutoDock Vina v1.2.7
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #
+# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #
+# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #
+# DOI 10.1021/acs.jcim.1c00203                                  #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, J. Comp. Chem. (2010)                         #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #
+# more information.                                             #
+#################################################################
+
+Scoring function : vina
+Rigid receptor: AChE_chain_A_cleaned.pdbqt
+Ligand: Quercetin.pdbqt
+Grid center: X -14.1085 Y -43.8327 Z 27.6699
+Grid size  : X 22 Y 22 Z 22
+Grid space : 0.375
+Exhaustiveness: 16
+CPU: 0
+Verbosity: 1
+
+Computing Vina grid ... done.
+Performing docking (random seed: -419931706) ...
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1        -10.2          0          0
+   2       -9.892      6.879      10.18
+   3       -9.625      9.125      12.01
+   4       -9.524      5.277      6.032
+   5       -9.419      2.776      5.241
+   6       -9.408      5.861      9.344
+   7        -9.28      6.546      8.362
+   8       -9.207      3.268      5.147
+   9       -8.909      2.988      5.599
+
+C:\03_Docking_RUN\04_Quercetin>"C:\Program Files (x86)\vina\vina_split_1.2.7_win.exe" --input Quercetin_output.pdbqt
+AutoDock Vina PDBQT Split v1.2.7
+Prefix for ligands will be Quercetin_output_ligand_
+Prefix for flexible side chains will be Quercetin_output_flex_
+
+C:\03_Docking_RUN\04_Quercetin>

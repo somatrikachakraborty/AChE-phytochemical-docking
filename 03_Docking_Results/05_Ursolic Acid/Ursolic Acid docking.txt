@@ -1,0 +1,229 @@
+Microsoft Windows [Version 10.0.22631.6199]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\DELL>cd..
+
+C:\Users>cd..
+
+C:\>cd 03_Docking_RUN
+
+C:\03_Docking_RUN>cd 05_Ursolic Acid
+
+C:\03_Docking_RUN\05_Ursolic Acid>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 2A72-1E4A
+
+ Directory of C:\03_Docking_RUN\05_Ursolic Acid
+
+12/23/2026  08:41 PM    <DIR>          .
+12/23/2026  07:54 PM    <DIR>          ..
+12/23/2026  07:44 PM           409,610 AChE_chain_A_cleaned.pdbqt
+12/23/2026  09:01 PM             3,199 Ursolic Acid.pdbqt
+               2 File(s)        412,809 bytes
+               2 Dir(s)  186,151,518,208 bytes free
+
+C:\03_Docking_RUN\05_Ursolic Acid>"C:\Program Files (x86)\vina\vina_1.2.7_win.exe" --config Ursolic Acid.txt
+AutoDock Vina v1.2.7
+Command line parse error: too many positional options have been specified on the command line
+
+Correct usage:
+
+Input:
+  --receptor arg             rigid part of the receptor (PDBQT)
+  --flex arg                 flexible side chains, if any (PDBQT)
+  --ligand arg               ligand (PDBQT)
+  --batch arg                batch directory or ligands (PDBQT)
+  --scoring arg (=vina)      scoring function (ad4, vina or vinardo)
+
+Search space (required):
+  --maps arg                 affinity maps for the autodock4.2 (ad4) or vina
+                             scoring function
+  --center_x arg             X coordinate of the center (Angstrom)
+  --center_y arg             Y coordinate of the center (Angstrom)
+  --center_z arg             Z coordinate of the center (Angstrom)
+  --size_x arg               size in the X dimension (Angstrom)
+  --size_y arg               size in the Y dimension (Angstrom)
+  --size_z arg               size in the Z dimension (Angstrom)
+  --autobox                  set maps dimensions based on input ligand(s) (for
+                             --score_only and --local_only)
+
+Output (optional):
+  --out arg                  output models (PDBQT), the default is chosen based
+                             on the ligand file name
+  --dir arg                  output directory for batch mode
+  --write_maps arg           output filename (directory + prefix name) for
+                             maps. Option --force_even_voxels may be needed to
+                             comply with .map format
+
+Misc (optional):
+  --cpu arg (=0)             the number of CPUs to use (the default is to try
+                             to detect the number of CPUs or, failing that, use
+                             1)
+  --seed arg (=0)            explicit random seed
+  --exhaustiveness arg (=8)  exhaustiveness of the global search (roughly
+                             proportional to time): 1+
+  --max_evals arg (=0)       number of evaluations in each MC run (if zero,
+                             which is the default, the number of MC steps is
+                             based on heuristics)
+  --num_modes arg (=9)       maximum number of binding modes to generate
+  --min_rmsd arg (=1)        minimum RMSD between output poses
+  --energy_range arg (=3)    maximum energy difference between the best binding
+                             mode and the worst one displayed (kcal/mol)
+  --spacing arg (=0.375)     grid spacing (Angstrom)
+  --verbosity arg (=1)       verbosity (0=no output, 1=normal, 2=verbose)
+
+Configuration file (optional):
+  --config arg               the above options can be put here
+
+Information (optional):
+  --help                     display usage summary
+  --help_advanced            display usage summary with advanced options
+  --version                  display program version
+
+
+C:\03_Docking_RUN\05_Ursolic Acid>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 2A72-1E4A
+
+ Directory of C:\03_Docking_RUN\05_Ursolic Acid
+
+12/23/2026  09:04 PM    <DIR>          .
+12/23/2026  07:54 PM    <DIR>          ..
+12/23/2026  07:44 PM           409,610 AChE_chain_A_cleaned.pdbqt
+12/23/2026  09:01 PM             3,199 Ursolic Acid.pdbqt
+12/23/2026  09:04 PM               219 Ursolic Acid.txt
+               3 File(s)        413,028 bytes
+               2 Dir(s)  186,151,522,304 bytes free
+
+C:\03_Docking_RUN\05_Ursolic Acid>"C:\Program Files (x86)\vina\vina_1.2.7_win.exe" --config Ursolic Acid.txt
+AutoDock Vina v1.2.7
+Command line parse error: too many positional options have been specified on the command line
+
+Correct usage:
+
+Input:
+  --receptor arg             rigid part of the receptor (PDBQT)
+  --flex arg                 flexible side chains, if any (PDBQT)
+  --ligand arg               ligand (PDBQT)
+  --batch arg                batch directory or ligands (PDBQT)
+  --scoring arg (=vina)      scoring function (ad4, vina or vinardo)
+
+Search space (required):
+  --maps arg                 affinity maps for the autodock4.2 (ad4) or vina
+                             scoring function
+  --center_x arg             X coordinate of the center (Angstrom)
+  --center_y arg             Y coordinate of the center (Angstrom)
+  --center_z arg             Z coordinate of the center (Angstrom)
+  --size_x arg               size in the X dimension (Angstrom)
+  --size_y arg               size in the Y dimension (Angstrom)
+  --size_z arg               size in the Z dimension (Angstrom)
+  --autobox                  set maps dimensions based on input ligand(s) (for
+                             --score_only and --local_only)
+
+Output (optional):
+  --out arg                  output models (PDBQT), the default is chosen based
+                             on the ligand file name
+  --dir arg                  output directory for batch mode
+  --write_maps arg           output filename (directory + prefix name) for
+                             maps. Option --force_even_voxels may be needed to
+                             comply with .map format
+
+Misc (optional):
+  --cpu arg (=0)             the number of CPUs to use (the default is to try
+                             to detect the number of CPUs or, failing that, use
+                             1)
+  --seed arg (=0)            explicit random seed
+  --exhaustiveness arg (=8)  exhaustiveness of the global search (roughly
+                             proportional to time): 1+
+  --max_evals arg (=0)       number of evaluations in each MC run (if zero,
+                             which is the default, the number of MC steps is
+                             based on heuristics)
+  --num_modes arg (=9)       maximum number of binding modes to generate
+  --min_rmsd arg (=1)        minimum RMSD between output poses
+  --energy_range arg (=3)    maximum energy difference between the best binding
+                             mode and the worst one displayed (kcal/mol)
+  --spacing arg (=0.375)     grid spacing (Angstrom)
+  --verbosity arg (=1)       verbosity (0=no output, 1=normal, 2=verbose)
+
+Configuration file (optional):
+  --config arg               the above options can be put here
+
+Information (optional):
+  --help                     display usage summary
+  --help_advanced            display usage summary with advanced options
+  --version                  display program version
+
+
+C:\03_Docking_RUN\05_Ursolic Acid>"C:\Program Files (x86)\vina\vina_1.2.7_win.exe" --config "Ursolic Acid.txt"
+AutoDock Vina v1.2.7
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #
+# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #
+# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #
+# DOI 10.1021/acs.jcim.1c00203                                  #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, J. Comp. Chem. (2010)                         #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #
+# more information.                                             #
+#################################################################
+
+Scoring function : vina
+Rigid receptor: AChE_chain_A_cleaned.pdbqt
+Ligand: Ursolic Acid.pdbqt
+Grid center: X -14.1085 Y -43.8327 Z 27.6699
+Grid size  : X 22 Y 22 Z 22
+Grid space : 0.375
+Exhaustiveness: 16
+CPU: 0
+Verbosity: 1
+
+Computing Vina grid ... done.
+Performing docking (random seed: 1257811278) ...
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -7.956          0          0
+   2       -7.671      2.352      8.018
+   3       -5.734      9.458      13.13
+   4       -5.636      2.044      3.638
+   5        -5.38      1.672       7.99
+   6       -5.377      1.912      2.849
+   7       -5.191      3.963      8.135
+   8        -3.34       3.51      8.572
+   9      -0.3276      2.536      4.073
+
+C:\03_Docking_RUN\05_Ursolic Acid>"C:\Program Files (x86)\vina\vina_split_1.2.7_win.exe" --input Ursolic Acid_output.pdbqt
+AutoDock Vina PDBQT Split v1.2.7
+Command line parse error: too many positional options have been specified on the command line
+
+Correct usage:
+
+Input:
+  --input arg            input to split (PDBQT)
+
+Output (optional) - defaults are chosen based on the input file name:
+  --ligand arg           prefix for ligands
+  --flex arg             prefix for side chains
+
+Information (optional):
+  --help                 print this message
+  --version              print program version
+
+
+C:\03_Docking_RUN\05_Ursolic Acid>"C:\Program Files (x86)\vina\vina_split_1.2.7_win.exe" --input "Ursolic Acid_output.pdbqt"
+AutoDock Vina PDBQT Split v1.2.7
+Prefix for ligands will be Ursolic Acid_output_ligand_
+Prefix for flexible side chains will be Ursolic Acid_output_flex_
+
+C:\03_Docking_RUN\05_Ursolic Acid>

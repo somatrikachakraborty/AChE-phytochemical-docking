@@ -1,0 +1,80 @@
+Microsoft Windows [Version 10.0.22631.6199]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\DELL>cd..
+
+C:\Users>cd..
+
+C:\>cd 03_Docking_RUN
+
+C:\03_Docking_RUN>cd 08_Galantamine_control
+
+C:\03_Docking_RUN\08_Galantamine_control>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 2A72-1E4A
+
+ Directory of C:\03_Docking_RUN\08_Galantamine_control
+
+12/23/2026  09:26 PM    <DIR>          .
+12/23/2026  07:54 PM    <DIR>          ..
+12/23/2026  07:44 PM           409,610 AChE_chain_A_cleaned.pdbqt
+12/23/2026  09:22 PM             2,060 Galantamine.pdbqt
+12/23/2026  09:26 PM               217 Galantamine.txt
+               3 File(s)        411,887 bytes
+               2 Dir(s)  186,152,656,896 bytes free
+
+C:\03_Docking_RUN\08_Galantamine_control>"C:\Program Files (x86)\vina\vina_1.2.7_win.exe" --config Galantamine.txt
+AutoDock Vina v1.2.7
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #
+# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #
+# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #
+# DOI 10.1021/acs.jcim.1c00203                                  #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, J. Comp. Chem. (2010)                         #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #
+# more information.                                             #
+#################################################################
+
+Scoring function : vina
+Rigid receptor: AChE_chain_A_cleaned.pdbqt
+Ligand: Galantamine.pdbqt
+Grid center: X -14.1085 Y -43.8327 Z 27.6699
+Grid size  : X 22 Y 22 Z 22
+Grid space : 0.375
+Exhaustiveness: 16
+CPU: 0
+Verbosity: 1
+
+Computing Vina grid ... done.
+Performing docking (random seed: -802462167) ...
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -10.55          0          0
+   2       -9.679      2.267       3.83
+   3       -8.626      3.442      5.939
+   4       -7.788      9.996       12.2
+   5       -7.365      2.684       5.36
+   6       -7.336      10.45      12.56
+   7       -6.652      7.106      9.466
+   8        -6.34      2.603      4.475
+   9       -6.153      2.221       4.54
+
+C:\03_Docking_RUN\08_Galantamine_control>"C:\Program Files (x86)\vina\vina_split_1.2.7_win.exe" --input Galantamine_output.pdbqt
+AutoDock Vina PDBQT Split v1.2.7
+Prefix for ligands will be Galantamine_output_ligand_
+Prefix for flexible side chains will be Galantamine_output_flex_
+
+C:\03_Docking_RUN\08_Galantamine_control>

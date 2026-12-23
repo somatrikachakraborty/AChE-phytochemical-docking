@@ -1,0 +1,80 @@
+Microsoft Windows [Version 10.0.22631.6199]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\DELL>cd..
+
+C:\Users>cd..
+
+C:\>cd 03_Docking_RUN
+
+C:\03_Docking_RUN>cd 02_Berberine
+
+C:\03_Docking_RUN\02_Berberine>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 2A72-1E4A
+
+ Directory of C:\03_Docking_RUN\02_Berberine
+
+12/23/2026  08:34 PM    <DIR>          .
+12/23/2026  07:54 PM    <DIR>          ..
+12/23/2026  07:44 PM           409,610 AChE_chain_A_cleaned.pdbqt
+12/23/2026  08:33 PM             2,303 Berberine.pdbqt
+12/23/2026  08:35 PM               213 Berberine.txt
+               3 File(s)        412,126 bytes
+               2 Dir(s)  186,144,985,088 bytes free
+
+C:\03_Docking_RUN\02_Berberine>"C:\Program Files (x86)\vina\vina_1.2.7_win.exe" --config Berberine.txt
+AutoDock Vina v1.2.7
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #
+# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #
+# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #
+# DOI 10.1021/acs.jcim.1c00203                                  #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, J. Comp. Chem. (2010)                         #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #
+# more information.                                             #
+#################################################################
+
+Scoring function : vina
+Rigid receptor: AChE_chain_A_cleaned.pdbqt
+Ligand: Berberine.pdbqt
+Grid center: X -14.1085 Y -43.8327 Z 27.6699
+Grid size  : X 22 Y 22 Z 22
+Grid space : 0.375
+Exhaustiveness: 16
+CPU: 0
+Verbosity: 1
+
+Computing Vina grid ... done.
+Performing docking (random seed: 572714432) ...
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -10.29          0          0
+   2       -10.27      4.021      9.862
+   3       -10.03       2.06      3.667
+   4       -9.317       1.53      7.987
+   5       -9.138      4.024      6.845
+   6       -9.097      2.287      2.683
+   7       -9.079      1.286      7.745
+   8       -8.823      4.768      7.702
+   9       -8.796      5.601      12.05
+
+C:\03_Docking_RUN\02_Berberine>"C:\Program Files (x86)\vina\vina_split_1.2.7_win.exe" --input Berberine_output.pdbqt
+AutoDock Vina PDBQT Split v1.2.7
+Prefix for ligands will be Berberine_output_ligand_
+Prefix for flexible side chains will be Berberine_output_flex_
+
+C:\03_Docking_RUN\02_Berberine>
