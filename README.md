@@ -6,7 +6,7 @@ Naturally occurring phytochemicals have been highly investigated to have neuropr
 Screening natural products through traditional experimental assays is often time consuming and resource intensive. In-silico structure based molecular docking overcomes this drawback by rapidly evaluating receptor-ligand complementarity at the atomic level. Using softwares such as AutoDock Vina, ligands are sampled within a specific 3-dimensional serach space inside the catalytic gorge defined by the co-crystallized inhibitor E20 in human AChE crystal structure PDB ID 4EY7. Analyzing the resulting binding scores and non-covalent interactions help compare natural compounds directly with established reference drugs. Performing parallel control redocking ensures computational reproducibility, verifies search-space precision and provides a reliable framework for benchmarking natural phytochemicals against standard inhibitors prior to experimental assays. 
 Two well-characterised acetylcholinesterase inhibitors, namely, Donepezil (E20 in PDB code 4EY7) and Galantamine, were included within this work to confirm the successful implementation of our molecular docking scheme. Donepezil was re-docked using the present method to examine whether the method can correctly predict the experimental binding mode of this molecule. Galantamine – another recognised acetylcholinesterase inhibitor – was also docked to the receptor and used as a ‘positive’ test case. Results from the Galantamine docking exercise were then used to provide an independent basis to compare and analyse the modelled binding modes and predicted binding strengths of the chosen plant compounds.
 
-Tools used
+##Tools used
 AutoDock Vina
 PyMOL
 Discovery Studio Visualizer
@@ -17,3 +17,21 @@ AutoDock Vina
 AutoDock Tools 
 MS Word
 MS Excel
+
+##Results
+Withanolide A	-11.100
+Curcumin	-10.740
+Berberine	-10.290
+Quercetin	-10.200
+Huperzine A	-9.819
+Ursolic Acid	−8.069
+Galantamine Positive control	-10.550
+E20 (Donepezil) Redocking comparator	-12.250
+
+## Author
+
+Somatrika Chakraborty
+
+## License
+
+CC BY 4.0 legal code.
