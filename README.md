@@ -12,5 +12,8 @@ PyMOL
 Discovery Studio Visualizer
 PubChem
 RCSB Protein Data Bank
+PyRyx
+AutoDock Vina
+AutoDock Tools 
 MS Word
 MS Excel
