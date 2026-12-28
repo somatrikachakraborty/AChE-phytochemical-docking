@@ -23,14 +23,28 @@ MS Excel
 
 ## Results
 
-Withanolide A	-11.100
-Curcumin	-10.740
-Berberine	-10.290
-Quercetin	-10.200
-Huperzine A	-9.819
-Ursolic Acid	−8.069
-Galantamine Positive control	-10.550
-E20 (Donepezil) Redocking comparator	-12.250
+Withanolide A:	-11.100 kcal/mol
+##
+
+Curcumin:	-10.740 kcal/mol
+##
+
+Berberine:	-10.290 kcal/mol
+##
+
+Quercetin:	-10.200 kcal/mol
+##
+
+Huperzine A:	-9.819 kcal/mol
+##
+
+Ursolic Acid:	−8.069 kcal/mol
+##
+
+Galantamine Positive control:	-10.550 kcal/mol
+##
+
+E20 (Donepezil) Redocking comparator:	-12.250 kcal/mol
 
 ## Author
 
