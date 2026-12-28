@@ -1,0 +1,80 @@
+Microsoft Windows [Version 10.0.22631.6199]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\DELL>cd..
+
+C:\Users>cd..
+
+C:\>cd 03_Docking_RUN
+
+C:\03_Docking_RUN>cd 05_Ursolic Acid
+
+C:\03_Docking_RUN\05_Ursolic Acid>cd docking run
+
+C:\03_Docking_RUN\05_Ursolic Acid\docking run>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 2A72-1E4A
+
+ Directory of C:\03_Docking_RUN\05_Ursolic Acid\docking run
+
+12/28/2026  12:08 PM    <DIR>          .
+12/28/2026  12:08 PM    <DIR>          ..
+12/23/2026  07:44 PM           409,610 AChE_chain_A_cleaned.pdbqt
+12/28/2026  12:08 PM               231 Ursolic Acid.txt
+12/28/2026  12:07 PM             3,207 Ursolic Acid_64945.pdbqt
+               3 File(s)        413,048 bytes
+               2 Dir(s)  185,045,250,048 bytes free
+C:\03_Docking_RUN\05_Ursolic Acid\docking run>"C:\Program Files (x86)\vina\vina_1.2.7_win.exe" --config "Ursolic Acid.txt"
+AutoDock Vina v1.2.7
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #
+# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #
+# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #
+# DOI 10.1021/acs.jcim.1c00203                                  #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, J. Comp. Chem. (2010)                         #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #
+# more information.                                             #
+#################################################################
+
+Scoring function : vina
+Rigid receptor: AChE_chain_A_cleaned.pdbqt
+Ligand: Ursolic Acid_64945.pdbqt
+Grid center: X -14.1085 Y -43.8327 Z 27.6699
+Grid size  : X 22 Y 22 Z 22
+Grid space : 0.375
+Exhaustiveness: 16
+CPU: 0
+Verbosity: 1
+
+Computing Vina grid ... done.
+Performing docking (random seed: -1290857244) ...
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -8.069          0          0
+   2       -7.768      2.317      8.006
+   3       -6.434      1.995      8.287
+   4        -6.34      9.492      13.15
+   5       -5.903      4.566      7.804
+   6       -5.292      1.762      2.321
+   7        -5.07      2.642      3.752
+   8       -3.803      4.347       7.42
+   9        -3.58      3.484      8.559
+C:\03_Docking_RUN\05_Ursolic Acid\docking run>"C:\Program Files (x86)\vina\vina_split_1.2.7_win.exe" --input "Ursolic Acid_64945_output.pdbqt"
+AutoDock Vina PDBQT Split v1.2.7
+Prefix for ligands will be Ursolic Acid_64945_output_ligand_
+Prefix for flexible side chains will be Ursolic Acid_64945_output_flex_
+
+C:\03_Docking_RUN\05_Ursolic Acid\docking run>

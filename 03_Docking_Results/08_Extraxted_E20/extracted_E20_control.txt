@@ -1,0 +1,13 @@
+receptor=AChE_chain_A_cleaned.pdbqt
+ligand=E20_crystal.pdbqt
+out=E20_crystal_output.pdbqt
+
+size_x = 22
+size_y = 22
+size_z = 22
+
+center_x=-14.108464
+center_y=-43.832714
+center_z=27.669929
+
+exhaustiveness=16

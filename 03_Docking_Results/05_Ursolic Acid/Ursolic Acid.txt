@@ -1,6 +1,6 @@
 receptor=AChE_chain_A_cleaned.pdbqt
-ligand=Ursolic Acid.pdbqt
-out=Ursolic Acid_output.pdbqt
+ligand=Ursolic Acid_64945.pdbqt
+out=Ursolic Acid_64945_output.pdbqt
 
 size_x = 22
 size_y = 22
