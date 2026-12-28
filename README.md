@@ -1,4 +1,4 @@
-Comparative In-Silico Evaluation of Selected Bioactive Phytochemicals and Standard Inhibitors Against Human Acetylcholinesterase (AChE)
+## Comparative In-Silico Evaluation of Selected Bioactive Phytochemicals and Standard Inhibitors Against Human Acetylcholinesterase (AChE)
 
 Neurogenerative disorders like Alzheimer’s disease are characterised by progressive cognitive decline, memory impairment and synaptic dysfunction. This disease causes loss of cholinergic neurons which lowers levels of acetylcholine causing memory and behavioral impairment. 
 The target enzyme is acetylcholinesterase (AChE, PDB ID: 4EY7), a serine hydrolase which hydrolyzes acetylcholine producing choline and acetate and is responsible for terminating nerve impulse transmission at cholinergic synapses. The Human Acetylcholinesterase is complexed with donepezil has a narrow, deep active site gorge lined with aromatic amino acids. The gorge consists of two functional regions- the CAS or catalytic active site and the PAS or the peripheral anionic site. Other than catalytic role, the PAS of acetylcholinesterase promotes aggregation of amyloid-beta peptides into neurotoxic fibrils, which causes a dual site inhibition which is particularly useful for therapeutic goals.
@@ -8,7 +8,8 @@ Screening natural products through traditional experimental assays is often time
 ##
 Two well-characterised acetylcholinesterase inhibitors, namely, Donepezil (E20 in PDB code 4EY7) and Galantamine, were included within this work to confirm the successful implementation of our molecular docking scheme. Donepezil was re-docked using the present method to examine whether the method can correctly predict the experimental binding mode of this molecule. Galantamine – another recognised acetylcholinesterase inhibitor – was also docked to the receptor and used as a ‘positive’ test case. Results from the Galantamine docking exercise were then used to provide an independent basis to compare and analyse the modelled binding modes and predicted binding strengths of the chosen plant compounds.
 
-##Tools used
+## Tools used
+
 AutoDock Vina
 PyMOL
 Discovery Studio Visualizer
@@ -20,7 +21,8 @@ AutoDock Tools
 MS Word
 MS Excel
 
-##Results
+## Results
+
 Withanolide A	-11.100
 Curcumin	-10.740
 Berberine	-10.290
